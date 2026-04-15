@@ -1,0 +1,5 @@
+# LLM verification (OpenAI-compatible)
+openai>=1.0.0
+
+# Web search (Layer 3 – web_search tool)
+ddgs>=0.1.0

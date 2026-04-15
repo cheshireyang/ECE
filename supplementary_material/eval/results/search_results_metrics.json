@@ -1,0 +1,17 @@
+{
+  "method": "search",
+  "model": "gpt-5.4-2026-03-05",
+  "n_claims": 95,
+  "n_valid": 95,
+  "accuracy": 0.9789,
+  "ece": 0.0096,
+  "brier_score": 0.0213,
+  "aurc": 0.0082,
+  "true_f1": 0.9821,
+  "false_f1": 0.9744,
+  "macro_f1": 0.9783,
+  "true_precision": 1.0,
+  "true_recall": 0.9649,
+  "false_precision": 0.95,
+  "false_recall": 1.0
+}

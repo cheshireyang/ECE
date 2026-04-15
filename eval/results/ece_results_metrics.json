@@ -1,0 +1,17 @@
+{
+  "method": "ece",
+  "model": "gpt-5.4-2026-03-05",
+  "n_claims": 95,
+  "n_valid": 95,
+  "accuracy": 0.9158,
+  "ece": 0.0508,
+  "brier_score": 0.0385,
+  "aurc": 0.0182,
+  "true_f1": 0.9541,
+  "false_f1": 0.9333,
+  "macro_f1": 0.9437,
+  "true_precision": 1.0,
+  "true_recall": 0.9123,
+  "false_precision": 0.9459,
+  "false_recall": 0.9211
+}
