@@ -45,3 +45,6 @@ Thumbs.db
 *.synctex.gz
 *.fls
 *.fdb_latexmk
+
+# Paper directory (excluded from repo)
+paper/
